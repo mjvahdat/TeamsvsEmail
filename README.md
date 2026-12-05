@@ -1,2 +1,2 @@
 Teams vs Email 
-Instructonal Design Portfolio Scenario-based E-Learning Module
+Instructional Design Portfolio Scenario-based E-Learning Module
